@@ -1,9 +1,9 @@
 metadata:
-  last_updated: '2026-11-23'
+  last_updated: '2026-11-30'
   source: Google Scholar via SerpApi (z2SHUxkAAAAJ)
 profile:
-  citations: 564
-  citations_since_2021: 494
+  citations: 567
+  citations_since_2021: 496
   h_index: 12
   h_index_since_2021: 11
   i10_index: 12
@@ -12,7 +12,7 @@ papers:
   z2SHUxkAAAAJ:UeHWp8X0CEIC:
     title: A multi-scale parameter adaptive method for state of charge and parameter estimation of lithium-ion batteries using dual Kalman filters
     year: '2019'
-    citations: 143
+    citations: 144
   z2SHUxkAAAAJ:eQOLeE2rZwMC:
     title: A Systematic Review of Electrochemical Model-based Lithium-ion Battery State Estimation in Battery Management Systems
     year: '2024'
@@ -33,12 +33,12 @@ papers:
     title: Estimation of the diesel particulate filter soot load based on an equivalent circuit model
     year: '2018'
     citations: 25
-  z2SHUxkAAAAJ:Se3iqnhoufwC:
-    title: 'Review of the Safe Operating Area (SOA) for Batteries: Evolving concepts and structured frameworks'
-    year: '2025'
-    citations: 23
   z2SHUxkAAAAJ:ufrVoPGSRksC:
     title: Comparative performance analysis of numerical discretization methods for electrochemical model of lithium-ion batteries
+    year: '2025'
+    citations: 24
+  z2SHUxkAAAAJ:Se3iqnhoufwC:
+    title: 'Review of the Safe Operating Area (SOA) for Batteries: Evolving concepts and structured frameworks'
     year: '2025'
     citations: 23
   z2SHUxkAAAAJ:WF5omc3nYNoC:
@@ -54,7 +54,7 @@ papers:
     year: '2020'
     citations: 17
   z2SHUxkAAAAJ:zYLM7Y9cAGgC:
-    title: Switched energy management strategy for fuel cell hybrid vehicle based on switch network
+    title: Switched Energy Management Strategy for Fuel Cell Hybrid Vehicle Based on Switch Network.
     year: '2020'
     citations: 15
   z2SHUxkAAAAJ:4TOpqqG69KYC:
@@ -101,6 +101,10 @@ papers:
     title: 'When voltage sensors fail: Electrochemically constrained fault-tolerant state estimation for flat-plateau LFP batteries'
     year: '2026'
     citations: 1
+  z2SHUxkAAAAJ:aqlVkmm33-oC:
+    title: Impact of Discretisation Methods in Battery SPM Models Design on EKF-Based State Estimation
+    year: '2026'
+    citations: 1
   z2SHUxkAAAAJ:0EnyYjriUFMC:
     title: Identifiability Analysis of a Pseudo-Two-Dimensional Model & Single Particle Model-Aided Parameter Estimation*
     year: '2025'
@@ -123,10 +127,6 @@ papers:
     citations: 0
   z2SHUxkAAAAJ:mVmsd5A6BfQC:
     title: Electrochemical Battery Model Atlas
-    year: '2026'
-    citations: 0
-  z2SHUxkAAAAJ:aqlVkmm33-oC:
-    title: Impact of Discretisation Methods in Battery SPM Models Design on EKF-Based State Estimation
     year: '2026'
     citations: 0
   z2SHUxkAAAAJ:M3ejUd6NZC8C:
