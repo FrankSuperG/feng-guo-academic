@@ -27,8 +27,9 @@
     h1 {
       margin: 0;
       color: #fff;
-      font-size: 2.75rem;
-      font-weight: 600;
+      font-family: var(--academic-display);
+      font-size: 3rem;
+      font-weight: 400;
       line-height: 1.15;
     }
   }
@@ -109,7 +110,28 @@
     }
   }
 
+  .publication-tools:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+
+    select {
+      flex: 1 0 12rem;
+      max-width: 100%;
+      min-height: 44px;
+      padding: 0 0.75rem;
+      font: inherit;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 4px;
+      color: var(--global-text-color);
+      background: var(--global-bg-color);
+    }
+  }
+
   .publication-search {
+    flex: 4 1 20rem;
+    min-width: 0;
     display: flex;
     align-items: center;
     gap: 0.7rem;
@@ -124,6 +146,7 @@
     }
 
     input {
+      min-width: 0;
       width: 100%;
       max-width: none;
       min-height: 46px;
@@ -150,15 +173,6 @@
     color: var(--page-muted);
   }
 
-  .pub-section-heading {
-    padding-bottom: 0.9rem;
-
-    h2 {
-      font-size: 1.3rem;
-      font-weight: 600;
-    }
-  }
-
   .publications h2.bibliography {
     margin: 2rem 0 0;
     color: var(--page-accent);
@@ -180,11 +194,40 @@
       box-shadow: none;
     }
 
+    [id] {
+      scroll-margin-top: 100px;
+
+      &:target {
+        box-shadow: inset 3px 0 var(--page-accent);
+        background: var(--page-soft);
+      }
+    }
+
     .title {
       margin: 0.35rem 0 0.5rem;
       font-size: 1.08rem;
       font-weight: 700;
       line-height: 1.5;
+
+      a {
+        color: inherit;
+
+        &:hover,
+        &:focus-visible {
+          color: var(--page-accent);
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .author [itemprop="author"] {
+      color: inherit;
+    }
+
+    .author em {
+      color: var(--page-accent);
+      font-weight: 700;
+      font-style: normal;
     }
 
     .author,
@@ -474,6 +517,10 @@
     border-color: var(--global-divider-color);
     background: transparent;
     color: var(--page-muted);
+  }
+
+  .repo-card {
+    scroll-margin-top: 85px;
   }
 
   a:focus-visible,

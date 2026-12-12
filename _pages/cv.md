@@ -4,12 +4,12 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 3
-description: Curriculum vitae of Feng Guo, FWO Senior Postdoctoral Fellow, including academic appointments, education, publications, battery modelling projects, awards, conference talks, open-source software, and scholarly service.
-keywords: Feng Guo CV, Feng Guo curriculum vitae, FWO Senior Postdoctoral Fellow, VITO, UHasselt, electrochemical battery modelling, battery state estimation, CPG-SPMT, Electrochemical Battery Model Atlas, conference talks, scholarly service
-last_modified_at: 2026-10-21
+seo_title: Feng Guo | Academic CV & Research Appointments
+description: "Academic CV of Feng Guo, FWO Senior Postdoctoral Fellow at VITO and Hasselt University and Visiting Researcher at the University of Warwick."
+last_modified_at: 2026-12-12
 academic_style: true
 section_key: cv
-page_intro: Academic appointments, research, and scholarly contributions.
+page_intro: FWO Senior Postdoctoral Fellow at VITO and Hasselt University. Visiting Researcher at the University of Warwick.
 footer_fixed: false
 cv_sections:
   - id: academic--industry-appointments
@@ -62,7 +62,7 @@ cv_sections:
 - **{{ site.data.publication_metrics.published_accepted }}** published or accepted peer-reviewed papers
 - **{{ site.data.publication_metrics.preprints }}** preprints with arXiv or SSRN links
 
-For full details with DOI/preprint links, JCR quartiles, and impact factors, see the [Publications page](/feng-guo-academic/publications/).
+Browse [papers, preprints and conference talks]({{ '/publications/' | relative_url }}) with publisher links and journal metrics.
 
 <h2 id="research-projects-pi"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research Projects (PI)</h2>
 
@@ -104,7 +104,7 @@ For full details with DOI/preprint links, JCR quartiles, and impact factors, see
 
 <h2 id="open-source--community"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Open-Source &amp; Community</h2>
 
-Open-source contributions include [CPG-SPMT on GitHub](https://github.com/FrankSuperG/CPG-SPMT), a control-oriented parameter-grouped single-particle model with thermal effects, and [Electrochemical Battery Model Atlas](https://github.com/FrankSuperG/electrochemical-battery-model-atlas), a curated reproducibility guide for public electrochemical battery model repositories.
+My [open-source battery research tools]({{ '/repositories/' | relative_url }}) include [CPG-SPMT](https://github.com/FrankSuperG/CPG-SPMT), a single particle model with thermal effects, the [Electrochemical Battery Model Atlas](https://github.com/FrankSuperG/electrochemical-battery-model-atlas), a reproducibility guide, and [E-BatP]({{ '/repositories/' | relative_url }}#e-batp), a library of traceable electrochemical parameters.
 
 Open datasets include [RoboBATT: Multirate Robot Battery and Actuator Telemetry Traces](https://zenodo.org/records/21853137), co-authored with Hongxing Liu. RoboBATT links battery-management-system measurements from two parallel lithium iron phosphate battery packs with joint-drive and chassis telemetry from an AGIBOT G2 Pro mobile dual-arm robot. The dataset includes aligned 10 Hz tables, field dictionaries, validation records, and analysis code, released under CC BY 4.0. DOI: [10.5281/zenodo.21853137](https://doi.org/10.5281/zenodo.21853137).
 

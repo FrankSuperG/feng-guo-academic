@@ -1,16 +1,24 @@
 {% if site.bib_search %}
   <script src="{{ '/assets/js/bibsearch.js' | relative_url | bust_file_cache }}" type="module"></script>
-  <div class="publication-search">
-    <label class="sr-only" for="bibsearch">Search publications</label>
-    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-    <input
-      type="search"
-      id="bibsearch"
-      spellcheck="false"
-      autocomplete="off"
-      class="search bibsearch-form-input"
-      placeholder="Search title, author, or venue"
-    >
+  <div class="publication-tools" hidden>
+    <div class="publication-search">
+      <label class="sr-only" for="bibsearch">Search publications</label>
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input
+        type="search"
+        id="bibsearch"
+        spellcheck="false"
+        autocomplete="off"
+        class="search bibsearch-form-input"
+        placeholder="Title, author, venue or DOI"
+      >
+    </div>
+    <select id="publication-filter" aria-label="Filter publications">
+      <option value="all">All works</option>
+      <option value="papers">Published &amp; accepted</option>
+      <option value="preprints">With preprint</option>
+      <option value="talks">Talks &amp; reports</option>
+    </select>
   </div>
   <p id="bibsearch-empty" class="publication-search-empty" role="status" hidden>No matching publications.</p>
 {% endif %}

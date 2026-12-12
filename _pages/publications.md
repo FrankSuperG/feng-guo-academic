@@ -4,11 +4,11 @@ permalink: /publications/
 title: Publications
 academic_style: true
 section_key: publications
-page_intro: Peer-reviewed research, preprints, and conference contributions.
+page_intro: Papers, preprints and talks on battery modelling, state estimation and control.
 footer_fixed: false
-description: Publications by Feng Guo on electrochemical battery modelling, battery state estimation, residual bias compensation, physics-guided AI, graph transformers, and 3D multi-object tracking, with DOI, IEEE Xplore, arXiv, JCR quartile, and impact-factor links.
-keywords: Feng Guo publications, electrochemical battery modelling papers, European Control Conference, ECC 2026, residual bias compensation dual extended Kalman filter, LFP SOC estimation, IEEE Xplore, graph transformer, Mamba state evolution, Journal of Power Sources, Journal of Energy Chemistry, physics-guided AI, arXiv battery preprints
-last_modified_at: 2026-10-21
+seo_title: Feng Guo Publications | Battery Models, Estimation & Safety
+description: "Browse Feng Guo’s papers, preprints and talks on lithium-ion battery modelling, state estimation and safety, with DOI, arXiv and SSRN links."
+last_modified_at: 2026-12-12
 nav: true
 nav_order: 2
 ---
@@ -17,10 +17,7 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-<section class="pub-section" id="works">
-  <div class="pub-section-heading">
-    <h2>Papers, Preprints & Talks</h2>
-  </div>
+<section class="pub-section" id="works" aria-label="Papers, preprints and talks">
   <div class="publications">
     {% bibliography --query @* --group_by year %}
   </div>

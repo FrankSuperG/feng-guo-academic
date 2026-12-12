@@ -21,9 +21,10 @@ layout: default
       <section class="academic-hero" aria-labelledby="academic-hero-title">
         <div class="academic-hero__inner">
           <div class="academic-hero__copy">
-            {% if page.hero.eyebrow %}
-              <p class="academic-hero__eyebrow">{{ page.hero.eyebrow }}</p>
-            {% endif %}
+            <p class="academic-hero__eyebrow">
+              <span>{{ page.hero.role }}</span>
+              <span>{{ page.hero.membership }}</span>
+            </p>
             <h1 id="academic-hero-title">{{ page.hero.title | default: site.title }}</h1>
             {% if page.hero.headline %}
               <p class="academic-hero__headline">{{ page.hero.headline }}</p>
@@ -46,6 +47,24 @@ layout: default
                 {% endfor %}
               </div>
             {% endif %}
+            {% if page.hero.links %}
+              <div class="academic-hero__links" aria-label="Profile links">
+                {% for link in page.hero.links %}
+                  <a
+                    href="{{ link.url | escape }}"
+                    target="_blank"
+                    rel="me noopener noreferrer"
+                    title="{{ link.label }}"
+                    aria-label="{{ link.label }}"
+                  >
+                    {% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %}
+                    <span>{{ link.label }}</span>
+                  </a>
+                {% endfor %}
+              </div>
+            {% elsif page.profile.more_info %}
+              <div class="academic-hero__links">{{ page.profile.more_info }}</div>
+            {% endif %}
           </div>
 
           {% if page.profile %}
@@ -54,29 +73,8 @@ layout: default
                 {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
                 {%
                   include figure.liquid loading="eager" path=profile_image_path class="academic-hero__image"
-                  sizes="(min-width: 1080px) 280px, 70vw" alt="Feng Guo" cache_bust=true
+                  sizes="(max-width: 700px) 96px, (max-width: 900px) 240px, 304px" alt="Feng Guo, battery researcher at VITO and Hasselt University" priority=true cache_bust=true
                 %}
-              {% endif %}
-              {% if page.hero.links %}
-                <div class="academic-hero__links" aria-label="Profile links">
-                  {% for link in page.hero.links %}
-                    <a
-                      href="{{ link.url }}"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      title="{{ link.label }}"
-                      aria-label="{{ link.label }}"
-                      {% if link.keep_label %}
-                        class="academic-hero__link--labelled"
-                      {% endif %}
-                    >
-                      {% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %}
-                      <span>{{ link.label }}</span>
-                    </a>
-                  {% endfor %}
-                </div>
-              {% elsif page.profile.more_info %}
-                <div class="academic-hero__links">{{ page.profile.more_info }}</div>
               {% endif %}
             </div>
           {% endif %}
@@ -84,12 +82,8 @@ layout: default
         {% if page.hero.metrics %}
           <div class="academic-hero__metrics" aria-label="Research metrics">
             {% for metric in page.hero.metrics %}
-              {% assign metric_value = metric.value %}
-              {% if metric.key == 'citations' %}
-                {% assign metric_value = site.data.citations.profile.citations | default: metric.value %}
-              {% elsif metric.key == 'h_index' %}
-                {% assign metric_value = site.data.citations.profile.h_index | default: metric.value %}
-              {% elsif metric.key == 'published_accepted' or metric.key == 'preprints' %}
+              {% assign metric_value = site.data.citations.profile[metric.key] | default: 'N/A' %}
+              {% if metric.key == 'published_accepted' or metric.key == 'preprints' %}
                 {% assign metric_value = site.data.publication_metrics[metric.key] %}
               {% endif %}
               <div>

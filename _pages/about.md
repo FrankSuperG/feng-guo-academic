@@ -1,27 +1,26 @@
 ---
 layout: about
 title: About
-description: Feng Guo researches Physics-Informed Battery Intelligence at VITO and UHasselt, connecting electrochemical modelling, fast parameter identification, robust state estimation, and sensor-fault tolerance for reliable battery management.
-keywords: Feng Guo, Physics-Informed Battery Intelligence, FWO Senior Postdoctoral Fellow, VITO, UHasselt, electrochemical battery modelling, robust battery state estimation, parameter identification, SOC estimation, lithium iron phosphate batteries, battery safety, sensor fault diagnosis, fault-tolerant control, physics-guided AI, battery management systems
-last_modified_at: 2026-11-15
+seo_title: Feng Guo | Battery Modelling & State Estimation | VITO & UHasselt
+description: "Feng Guo is an FWO Senior Postdoctoral Fellow at VITO and Hasselt University working on electrochemical battery models, state estimation and fault diagnosis."
+last_modified_at: 2026-12-12
 permalink: /
 subtitle: FWO Senior Postdoctoral Fellow · Joint Postdoc at VITO & UHasselt (Belgium)
 footer_fixed: false
 
 hero:
-  eyebrow: FWO Senior Postdoctoral Fellow · IEEE Senior Member
+  role: FWO Senior Postdoctoral Fellow
+  membership: IEEE Senior Member
   title: Feng Guo
-  headline: Physics-Informed<br>Battery Intelligence
-  lead: Developing physics-informed models and estimation methods to make battery management systems more accurate, robust, and interpretable.
-  affiliations: VITO & UHasselt · Belgium<br>Visiting Researcher · WMG, University of Warwick
+  headline: Physics-Informed Battery Intelligence
+  lead: I develop electrochemical models that help battery management systems estimate charge, detect sensor faults and track how lithium-ion cells age.
+  affiliations: VITO & Hasselt University (UHasselt), Belgium<br>Visiting Researcher · WMG, University of Warwick
   metrics:
     - key: published_accepted
       label: published & accepted papers
     - key: citations
-      value: "459"
       label: Google Scholar citations
     - key: h_index
-      value: "12"
       label: h-index
     - key: preprints
       label: preprints
@@ -45,11 +44,9 @@ hero:
     - label: VITO
       url: https://vito.be/en/about-vito/employees/feng-guo
       icon: fa-solid fa-building
-      keep_label: true
     - label: UHasselt
       url: https://www.uhasselt.be/en/who-is-who/feng-guo
       icon: fa-solid fa-graduation-cap
-      keep_label: true
     - label: GitHub
       url: https://github.com/FrankSuperG
       icon: fa-brands fa-github
@@ -65,22 +62,30 @@ research_interests:
     step: MODEL
     icon: fa-wave-square
     title: Control-oriented electrochemical battery modelling
-    description: SPM/P2D model reduction, grouped electrochemical parameters, thermal coupling, and fast parameter identification with BOLT.
+    description: I simplify electrochemical models for real-time control while retaining the effects of temperature and lithium transport.
+    paper: guo2026_cpc
+    paper_label: CPG-SPMT model
   - id: research-estimation
     step: ESTIMATE
     icon: fa-crosshairs
     title: Battery state estimation and parameter identification
-    description: Robust SOC estimation, physics-guided Kalman filtering, observer design, and joint state-parameter estimation under uncertainty.
+    description: I use operating data to identify model parameters and Kalman filters to estimate state of charge (SOC) as conditions change.
+    paper: guo2026_apen_bolt
+    paper_label: BOLT parameter estimation
   - id: research-safety
     step: PROTECT
     icon: fa-shield-halved
     title: Battery safety, fault diagnosis, and fault-tolerant control
-    description: Sensor-fault diagnosis and fault-tolerant SOC estimation for reliable battery operation, extending towards interpretable ageing diagnostics and safety- and lifetime-aware control.
+    description: I study how to distinguish sensor faults from changes inside the cell and how ageing affects safe operation.
+    paper: guo2026_ensm_voltage_sensors
+    paper_label: Voltage sensor faults
   - id: research-learning
     step: LEARN
     icon: fa-brain
     title: Physics-guided AI for battery management systems
-    description: Hybrid physics-learning models that preserve interpretability while improving robustness under real operating conditions.
+    description: I combine Kalman filtering with machine learning to correct errors that an electrochemical model alone cannot explain.
+    paper: guo2026_pgkl
+    paper_label: Residual Kalman learning
 
 profile:
   align: right
@@ -99,18 +104,9 @@ latest_posts:
   enabled: false
 ---
 
-<section class="home-section home-section--lead" aria-label="About Feng Guo">
-  <p>
-    I am <strong>Feng Guo</strong>, an <strong>FWO Senior Postdoctoral Fellow</strong> and <strong>IEEE Senior Member</strong>, working jointly with <strong>VITO</strong> and <strong>UHasselt</strong> in Belgium. My research connects electrochemical modelling and parameter identification with robust state estimation and fault-tolerant battery management.
-  </p>
-  <p class="home-research-question">
-    <strong>Research question</strong>
-    How can we estimate battery states accurately, reliably, and efficiently when sensing is limited, model parameters are uncertain, and sensors can fail?
-  </p>
-</section>
-
-<section class="home-section home-section--research">
-  <h2>Research Interests</h2>
+<section class="home-section home-section--research" aria-labelledby="research-interests">
+  <h2 id="research-interests">Research Interests</h2>
+  <p class="research-intro">In a lithium iron phosphate (LFP) cell, voltage can stay nearly constant as the battery discharges. How much charge is left, and can we still tell if a voltage sensor fails?</p>
   {% include research-framework.liquid %}
   <div class="research-grid">
     {% for interest in page.research_interests %}
@@ -121,6 +117,7 @@ latest_posts:
         </div>
         <h3>{{ interest.title }}</h3>
         <p>{{ interest.description }}</p>
+        <a class="research-paper" href="{{ '/publications/' | relative_url }}#{{ interest.paper }}">{{ interest.paper_label }} <span aria-hidden="true">&rarr;</span></a>
       </article>
     {% endfor %}
   </div>

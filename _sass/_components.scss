@@ -189,7 +189,7 @@ ul.task-list input[type="checkbox"] {
 
   .academic-hero__inner {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(240px, 280px);
+    grid-template-columns: minmax(0, 1fr) 304px;
     gap: 2.4rem;
     align-items: center;
     max-width: 1080px;
@@ -342,16 +342,6 @@ ul.task-list input[type="checkbox"] {
     }
   }
 
-  .home-section--lead {
-    max-width: 860px;
-
-    p {
-      color: var(--global-text-color);
-      font-size: 1.03rem;
-      line-height: 1.85;
-    }
-  }
-
   .home-section--research {
     width: 100vw;
     margin-left: calc(50% - 50vw);
@@ -480,7 +470,6 @@ html[data-theme="dark"] {
       max-width: 360px;
     }
 
-    .academic-hero__metrics,
     .research-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }

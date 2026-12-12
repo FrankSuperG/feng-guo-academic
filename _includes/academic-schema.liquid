@@ -1,0 +1,54 @@
+{% assign home = site.pages | where: 'permalink', '/' | first %}
+{% assign root = '/' | absolute_url %}
+{% assign person_id = root | append: '#person' %}
+{% assign website_id = root | append: '#website' %}
+{% assign page_type = 'WebPage' %}
+{% if page.hero %}
+  {% assign page_type = 'ProfilePage' %}
+{% elsif page.section_key == 'publications' or page.section_key == 'repositories' %}
+  {% assign page_type = 'CollectionPage' %}
+{% elsif page.layout == 'post' %}
+  {% assign page_type = 'BlogPosting' %}
+{% endif %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": {{ person_id | jsonify }},
+        "name": {{ author_name | jsonify }},
+        "url": {{ root | jsonify }},
+        "image": {{ site.og_image | absolute_url | jsonify }},
+        "jobTitle": {{ home.hero.role | jsonify }},
+        "affiliation": [
+          {"@type": "Organization", "name": "VITO"},
+          {"@type": "CollegeOrUniversity", "name": "Hasselt University", "alternateName": "UHasselt"},
+          {"@type": "CollegeOrUniversity", "name": "University of Warwick"}
+        ],
+        "knowsAbout": {{ home.research_interests | map: 'title' | jsonify }},
+        "sameAs": {{ home.hero.links | map: 'url' | jsonify }}
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ website_id | jsonify }},
+        "name": {{ site_name | jsonify }},
+        "url": {{ root | jsonify }},
+        "publisher": {"@id": {{ person_id | jsonify }}}
+      },
+      {
+        "@type": {{ page_type | jsonify }},
+        "@id": {{ canonical_url | append: '#page' | jsonify }},
+        "url": {{ canonical_url | jsonify }},
+        "name": {{ seo_title | jsonify }},
+        "description": {{ description | jsonify }},
+        "inLanguage": {{ site.lang | jsonify }},
+        "isPartOf": {"@id": {{ website_id | jsonify }}},
+        {% if page.hero or page.section_key == 'cv' %}
+          "mainEntity": {"@id": {{ person_id | jsonify }}},
+        {% endif %}
+        "author": {"@id": {{ person_id | jsonify }}}
+      }
+    ]
+  }
+</script>
