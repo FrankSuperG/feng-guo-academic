@@ -1,9 +1,9 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-14'
   source: Google Scholar via SerpApi (z2SHUxkAAAAJ)
 profile:
-  citations: 575
-  citations_since_2021: 504
+  citations: 576
+  citations_since_2021: 505
   h_index: 12
   h_index_since_2021: 11
   i10_index: 12
@@ -12,7 +12,7 @@ papers:
   z2SHUxkAAAAJ:UeHWp8X0CEIC:
     title: A multi-scale parameter adaptive method for state of charge and parameter estimation of lithium-ion batteries using dual Kalman filters
     year: '2019'
-    citations: 144
+    citations: 145
   z2SHUxkAAAAJ:eQOLeE2rZwMC:
     title: A Systematic Review of Electrochemical Model-based Lithium-ion Battery State Estimation in Battery Management Systems
     year: '2024'
