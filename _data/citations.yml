@@ -1,13 +1,13 @@
 metadata:
-  last_updated: '2026-12-21'
+  last_updated: '2026-12-28'
   source: Google Scholar via SerpApi (z2SHUxkAAAAJ)
 profile:
-  citations: 584
-  citations_since_2021: 513
+  citations: 590
+  citations_since_2021: 519
   h_index: 12
   h_index_since_2021: 11
-  i10_index: 12
-  i10_index_since_2021: 12
+  i10_index: 13
+  i10_index_since_2021: 13
 papers:
   z2SHUxkAAAAJ:UeHWp8X0CEIC:
     title: A multi-scale parameter adaptive method for state of charge and parameter estimation of lithium-ion batteries using dual Kalman filters
@@ -16,7 +16,7 @@ papers:
   z2SHUxkAAAAJ:eQOLeE2rZwMC:
     title: A Systematic Review of Electrochemical Model-based Lithium-ion Battery State Estimation in Battery Management Systems
     year: '2024'
-    citations: 108
+    citations: 110
   z2SHUxkAAAAJ:2osOgNQ5qMEC:
     title: Lithium-ion battery online rapid state-of-power estimation under multiple constraints
     year: '2018'
@@ -32,7 +32,7 @@ papers:
   z2SHUxkAAAAJ:Se3iqnhoufwC:
     title: 'Review of the Safe Operating Area (SOA) for Batteries: Evolving concepts and structured frameworks'
     year: '2025'
-    citations: 25
+    citations: 26
   z2SHUxkAAAAJ:ufrVoPGSRksC:
     title: Comparative performance analysis of numerical discretization methods for electrochemical model of lithium-ion batteries
     year: '2025'
@@ -44,7 +44,7 @@ papers:
   z2SHUxkAAAAJ:LkGwnXOMwfcC:
     title: A Control-Oriented Simplified Single Particle Model with Grouped Parameter and Sensitivity Analysis for Lithium-Ion Batteries
     year: '2025'
-    citations: 20
+    citations: 21
   z2SHUxkAAAAJ:WF5omc3nYNoC:
     title: "The equivalent circuit battery model parameter sensitivity analysis for lithium\u2010ion batteries by Monte Carlo simulation"
     year: '2019'
@@ -60,7 +60,7 @@ papers:
   z2SHUxkAAAAJ:4TOpqqG69KYC:
     title: 'Cpg-spmt: Control-oriented parameter-grouped single particle model with thermal effects for lithium-ion batteries'
     year: '2026'
-    citations: 9
+    citations: 10
   z2SHUxkAAAAJ:KlAtU1dfN6UC:
     title: Residual Bias Compensation Filter for Physics-Based SOC Estimation in Lithium Iron Phosphate Batteries
     year: '2025'
@@ -97,16 +97,16 @@ papers:
     title: 'Rapid and robust parameter estimation for electrochemical battery models via BOLT: A batch-optimized local-to-global technique'
     year: '2026'
     citations: 2
+  z2SHUxkAAAAJ:aqlVkmm33-oC:
+    title: Impact of Discretisation Methods in Battery SPM Models Design on EKF-Based State Estimation
+    year: '2026'
+    citations: 2
   z2SHUxkAAAAJ:L8Ckcad2t8MC:
     title: 'When voltage sensors fail: Electrochemically constrained fault-tolerant state estimation for flat-plateau LFP batteries'
     year: '2026'
     citations: 1
   z2SHUxkAAAAJ:7PzlFSSx8tAC:
     title: Residual Bias Compensation Dual Extended Kalman Filter for Physics-Based SOC Estimation in Lithium Iron Phosphate Batteries
-    year: '2026'
-    citations: 1
-  z2SHUxkAAAAJ:aqlVkmm33-oC:
-    title: Impact of Discretisation Methods in Battery SPM Models Design on EKF-Based State Estimation
     year: '2026'
     citations: 1
   z2SHUxkAAAAJ:0EnyYjriUFMC:
@@ -123,6 +123,10 @@ papers:
     citations: 0
   z2SHUxkAAAAJ:qUcmZB5y_30C:
     title: Snapshot-Based Aging Interpretation of Field-Aged Graphite/NMC Cells Using a Grouped Electrochemical Model
+    year: '2026'
+    citations: 0
+  z2SHUxkAAAAJ:hC7cP41nSMkC:
+    title: 'RoboBATT: Multirate Robot Battery and Actuator Telemetry Traces'
     year: '2026'
     citations: 0
   z2SHUxkAAAAJ:dhFuZR0502QC:
