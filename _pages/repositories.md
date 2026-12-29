@@ -4,11 +4,11 @@ permalink: /repositories/
 title: Repositories
 academic_style: true
 section_key: repositories
-page_intro: Code, model parameters and robot telemetry for reproducible battery research.
+page_intro: Models, parameters, failure cases and robot telemetry for reproducible battery research.
 footer_fixed: false
 seo_title: Feng Guo | Open-Source Battery Models & Datasets
-description: "Explore Feng Guo’s open battery research tools: CPG-SPMT, the Electrochemical Battery Model Atlas, E-BatP parameters and the RoboBATT robot telemetry dataset."
-last_modified_at: 2026-12-12
+description: "Explore Feng Guo’s open battery research tools: CPG-SPMT, the Electrochemical Battery Model Atlas, E-BatP, Battery Failure Atlas and RoboBATT."
+last_modified_at: 2026-12-29
 nav: true
 nav_order: 4
 ---
@@ -60,23 +60,54 @@ nav_order: 4
   </article>
 
   <article class="repo-card" id="e-batp">
-    {% include figure.liquid path="assets/img/ebatp-logo.png" width="240" height="180" sizes="(max-width: 700px) 280px, 240px" alt="" loading="lazy" %}
+    {% include figure.liquid path="assets/img/ebatp-logo.png" width="240" height="180" sizes="(max-width: 700px) 280px, 240px" alt="E-BatP: Electrochemical Battery Parameters logo" loading="lazy" %}
     <div>
       <p class="repo-eyebrow">Open electrochemical parameter library</p>
-      <h2>E-BatP: Electrochemical Battery Parameters</h2>
-      <p>
-        A library of traceable lithium-ion battery parameters for DFN/P2D, SPM, and SPMe models, with links to the cells and experiments behind each record.
-      </p>
+      <h2>E-BatP — Electrochemical Battery Parameters</h2>
+      <p>A Python library and searchable catalog of lithium-ion battery parameters for DFN/P2D, SPM and SPMe models.</p>
       <ul>
-        <li>Electrode open-circuit potential (OCP) curves, solid-state diffusion, and reaction kinetics</li>
-        <li>Material and cell indexes with parameter definitions, test conditions, and cell-matching evidence</li>
-        <li>Supporting full-cell test links and source-specific data licenses</li>
+        <li>19 cell or study packages and 90 electrode open-circuit potential records across 13 material labels</li>
+        <li>1,041 other parameter records, including diffusion, kinetics, geometry and thermal properties</li>
+        <li>Cell-matching notes, source licenses and links to supporting full-cell experiments</li>
       </ul>
-      <a href="https://github.com/FrankSuperG/electrochemical-battery-parameters" class="repo-link" target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
-        <span>View repository</span>
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-      </a>
+      <p>Research Foundation – Flanders (FWO) · Grant <strong>{{ site.data.open_resources.fwo_grant }}</strong></p>
+      <div class="repo-actions">
+        <a href="{{ site.data.open_resources.ebatp.github }}" class="repo-link" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <span>View repository</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://doi.org/{{ site.data.open_resources.ebatp.doi }}" class="repo-link repo-link--secondary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-fingerprint" aria-hidden="true"></i>
+          <span>Zenodo DOI {{ site.data.open_resources.ebatp.doi }}</span>
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <article class="repo-card" id="battery-failure-atlas">
+    {% include figure.liquid path="assets/img/batfa-logo.png" width="240" height="180" sizes="(max-width: 700px) 280px, 240px" alt="Battery Failure Atlas (BatFA) logo" loading="lazy" %}
+    <div>
+      <p class="repo-eyebrow">Battery failure data and diagnostics</p>
+      <h2>Battery Failure Atlas (BatFA)</h2>
+      <p>A searchable catalog of battery system faults that connects field reports and laboratory tests with diagnostic evidence.</p>
+      <ul>
+        <li>106 findings from 70 sources, covering cells, connections, sensors, actuators and charging systems</li>
+        <li>Eight downloadable BMS and CAN recordings indexed by timing, plus five gateway and controller logs</li>
+        <li>Separate filters for recording windows and repair evidence, with CSV tables, SQLite and offline search</li>
+      </ul>
+      <p>Research Foundation – Flanders (FWO) · Grant <strong>{{ site.data.open_resources.fwo_grant }}</strong></p>
+      <div class="repo-actions">
+        <a href="{{ site.data.open_resources.batfa.github }}" class="repo-link" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <span>View repository</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://doi.org/{{ site.data.open_resources.batfa.doi }}" class="repo-link repo-link--secondary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-fingerprint" aria-hidden="true"></i>
+          <span>Zenodo DOI {{ site.data.open_resources.batfa.doi }}</span>
+        </a>
+      </div>
     </div>
   </article>
 

@@ -1,0 +1,7 @@
+fwo_grant: "1252326N"
+ebatp:
+  github: https://github.com/FrankSuperG/electrochemical-battery-parameters
+  doi: "10.5281/zenodo.25758604"
+batfa:
+  github: https://github.com/FrankSuperG/battery-failure-atlas
+  doi: "10.5281/zenodo.25757644"

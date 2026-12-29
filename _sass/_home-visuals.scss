@@ -502,7 +502,17 @@ html[data-theme="dark"] body.academic-page {
 
   .home-resource-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    @media (min-width: 901px) {
+      > .home-resource {
+        grid-column: span 2;
+      }
+
+      > .home-resource:nth-last-child(-n + 2) {
+        grid-column: span 3;
+      }
+    }
     gap: 1.25rem;
   }
 
@@ -566,6 +576,19 @@ html[data-theme="dark"] body.academic-page {
     font-weight: 600;
   }
 
+  .home-resource-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.1rem;
+    margin-top: auto;
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+    }
+  }
+
   .home-resource-destination {
     display: inline-flex;
     align-items: center;
@@ -622,6 +645,12 @@ html[data-theme="dark"] .academic-home {
 
   .research-grid p {
     opacity: 1;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .academic-home .home-resource-grid > .home-resource:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 

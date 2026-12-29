@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 seo_title: Feng Guo | Academic CV & Research Appointments
 description: "Academic CV of Feng Guo, FWO Senior Postdoctoral Fellow at VITO and Hasselt University and Visiting Researcher at the University of Warwick."
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-29
 academic_style: true
 section_key: cv
 page_intro: FWO Senior Postdoctoral Fellow at VITO and Hasselt University. Visiting Researcher at the University of Warwick.
@@ -66,7 +66,7 @@ Browse [papers, preprints and conference talks]({{ '/publications/' | relative_u
 
 <h2 id="research-projects-pi"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research Projects (PI)</h2>
 
-- **FWO Senior Postdoctoral Fellowship, Belgium** (2025–present)<br>
+- **FWO Senior Postdoctoral Fellowship, Belgium** (2025–present) · Grant {{ site.data.open_resources.fwo_grant }}<br>
   Research on battery fault mechanism and fault-tolerant control based on electrochemical models in cloud BMS.
 
 - **Sichuan Provincial “Miaozi” Project, China** (2016–2018)<br>
@@ -104,7 +104,10 @@ Browse [papers, preprints and conference talks]({{ '/publications/' | relative_u
 
 <h2 id="open-source--community"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Open-Source &amp; Community</h2>
 
-My [open-source battery research tools]({{ '/repositories/' | relative_url }}) include [CPG-SPMT](https://github.com/FrankSuperG/CPG-SPMT), a single particle model with thermal effects, the [Electrochemical Battery Model Atlas](https://github.com/FrankSuperG/electrochemical-battery-model-atlas), a reproducibility guide, and [E-BatP]({{ '/repositories/' | relative_url }}#e-batp), a library of traceable electrochemical parameters.
+My [open-source battery research tools]({{ '/repositories/' | relative_url }}) include [CPG-SPMT](https://github.com/FrankSuperG/CPG-SPMT), a single particle model with thermal effects, and the [Electrochemical Battery Model Atlas](https://github.com/FrankSuperG/electrochemical-battery-model-atlas), a reproducibility guide.
+
+- **[E-BatP]({{ site.data.open_resources.ebatp.github }})** provides traceable electrochemical parameters and supporting cell measurements. [Zenodo DOI {{ site.data.open_resources.ebatp.doi }}](https://doi.org/{{ site.data.open_resources.ebatp.doi }})
+- **[Battery Failure Atlas]({{ site.data.open_resources.batfa.github }})** indexes BMS recordings, field diagnoses and controlled failure tests. [Zenodo DOI {{ site.data.open_resources.batfa.doi }}](https://doi.org/{{ site.data.open_resources.batfa.doi }})
 
 Open datasets include [RoboBATT: Multirate Robot Battery and Actuator Telemetry Traces](https://zenodo.org/records/21853137), co-authored with Hongxing Liu. RoboBATT links battery-management-system measurements from two parallel lithium iron phosphate battery packs with joint-drive and chassis telemetry from an AGIBOT G2 Pro mobile dual-arm robot. The dataset includes aligned 10 Hz tables, field dictionaries, validation records, and analysis code, released under CC BY 4.0. DOI: [10.5281/zenodo.21853137](https://doi.org/10.5281/zenodo.21853137).
 

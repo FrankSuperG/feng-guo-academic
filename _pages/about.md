@@ -3,7 +3,7 @@ layout: about
 title: About
 seo_title: Feng Guo | Battery Modelling & State Estimation | VITO & UHasselt
 description: "Feng Guo is an FWO Senior Postdoctoral Fellow at VITO and Hasselt University working on electrochemical battery models, state estimation and fault diagnosis."
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-29
 permalink: /
 subtitle: FWO Senior Postdoctoral Fellow · Joint Postdoc at VITO & UHasselt (Belgium)
 footer_fixed: false
@@ -146,13 +146,26 @@ latest_posts:
       <p>A curated guide to public electrochemical battery models and reproducible workflows.</p>
       <span class="home-resource-destination"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
     </a>
-    <a class="home-resource" href="https://github.com/FrankSuperG/electrochemical-battery-parameters" target="_blank" rel="noopener noreferrer">
-      {% include figure.liquid path="assets/img/ebatp-logo.png" width="280" height="160" sizes="(max-width: 900px) 420px, 250px" alt="" loading="lazy" %}
-      <span class="home-resource-type">Open parameter library</span>
+    <article class="home-resource">
+      {% include figure.liquid path="assets/img/ebatp-logo.png" width="280" height="160" sizes="(max-width: 700px) 90vw, 350px" alt="E-BatP logo" loading="lazy" %}
+      <span class="home-resource-type">Open parameter library · FWO {{ site.data.open_resources.fwo_grant }}</span>
       <h3>E-BatP</h3>
-      <p>Traceable electrode OCP curves, diffusion, and kinetics for DFN/P2D, SPM, and SPMe models.</p>
-      <span class="home-resource-destination"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-    </a>
+      <p>Find electrode OCP curves, diffusion and kinetic parameters for DFN/P2D, SPM and SPMe models.</p>
+      <div class="home-resource-links">
+        <a class="home-resource-destination" href="{{ site.data.open_resources.ebatp.github }}" target="_blank" rel="noopener noreferrer" aria-label="E-BatP on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="home-resource-destination" href="https://doi.org/{{ site.data.open_resources.ebatp.doi }}" target="_blank" rel="noopener noreferrer" aria-label="E-BatP on Zenodo, DOI {{ site.data.open_resources.ebatp.doi }}"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> Zenodo DOI</a>
+      </div>
+    </article>
+    <article class="home-resource">
+      {% include figure.liquid path="assets/img/batfa-logo.png" width="280" height="160" sizes="(max-width: 700px) 90vw, 350px" alt="Battery Failure Atlas logo" loading="lazy" %}
+      <span class="home-resource-type">Failure data and diagnostics · FWO {{ site.data.open_resources.fwo_grant }}</span>
+      <h3>Battery Failure Atlas</h3>
+      <p>Explore BMS and CAN logs and check which battery faults were confirmed by inspection or repair.</p>
+      <div class="home-resource-links">
+        <a class="home-resource-destination" href="{{ site.data.open_resources.batfa.github }}" target="_blank" rel="noopener noreferrer" aria-label="Battery Failure Atlas on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="home-resource-destination" href="https://doi.org/{{ site.data.open_resources.batfa.doi }}" target="_blank" rel="noopener noreferrer" aria-label="Battery Failure Atlas on Zenodo, DOI {{ site.data.open_resources.batfa.doi }}"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> Zenodo DOI</a>
+      </div>
+    </article>
     <a class="home-resource" href="https://zenodo.org/records/21853137" target="_blank" rel="noopener noreferrer">
       {% include figure.liquid path="assets/img/robobatt-dataset.jpg" class="home-resource-image--square" width="160" height="160" sizes="160px" alt="RoboBATT dataset logo" loading="lazy" %}
       <span class="home-resource-type">Open dataset</span>
