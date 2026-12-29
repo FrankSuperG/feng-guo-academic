@@ -132,20 +132,26 @@ latest_posts:
     <a class="home-inline-link" href="{{ '/repositories/' | relative_url }}">All resources <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
   </div>
   <div class="home-resource-grid">
-    <a class="home-resource" href="https://github.com/FrankSuperG/CPG-SPMT" target="_blank" rel="noopener noreferrer">
+    <article class="home-resource">
       {% include figure.liquid path="assets/img/cpg-spmt-logo.png" width="280" height="160" sizes="(max-width: 900px) 420px, 250px" alt="CPG-SPMT logo" loading="lazy" %}
       <span class="home-resource-type">Open-source model</span>
       <h3>CPG-SPMT</h3>
       <p>Control-oriented, parameter-grouped electrochemical modelling with thermal effects.</p>
-      <span class="home-resource-destination"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-    </a>
-    <a class="home-resource" href="https://github.com/FrankSuperG/electrochemical-battery-model-atlas" target="_blank" rel="noopener noreferrer">
+      <div class="home-resource-links">
+        <a class="home-resource-destination" href="{{ site.data.open_resources.cpg_spmt.github }}" target="_blank" rel="noopener noreferrer" aria-label="CPG-SPMT on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="home-resource-destination" href="https://doi.org/{{ site.data.open_resources.cpg_spmt.doi }}" target="_blank" rel="noopener noreferrer" aria-label="CPG-SPMT on Zenodo, DOI {{ site.data.open_resources.cpg_spmt.doi }}"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> Zenodo DOI</a>
+      </div>
+    </article>
+    <article class="home-resource">
       {% include figure.liquid path="assets/img/battery-model-atlas-logo.png" width="280" height="160" sizes="(max-width: 900px) 420px, 250px" alt="Electrochemical Battery Model Atlas logo" loading="lazy" %}
       <span class="home-resource-type">Reproducibility guide</span>
       <h3>Battery Model Atlas</h3>
       <p>A curated guide to public electrochemical battery models and reproducible workflows.</p>
-      <span class="home-resource-destination"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-    </a>
+      <div class="home-resource-links">
+        <a class="home-resource-destination" href="{{ site.data.open_resources.model_atlas.github }}" target="_blank" rel="noopener noreferrer" aria-label="Electrochemical Battery Model Atlas on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="home-resource-destination" href="https://doi.org/{{ site.data.open_resources.model_atlas.doi }}" target="_blank" rel="noopener noreferrer" aria-label="Electrochemical Battery Model Atlas on Zenodo, DOI {{ site.data.open_resources.model_atlas.doi }}"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> Zenodo DOI</a>
+      </div>
+    </article>
     <article class="home-resource">
       {% include figure.liquid path="assets/img/ebatp-logo.png" width="280" height="160" sizes="(max-width: 700px) 90vw, 350px" alt="E-BatP logo" loading="lazy" %}
       <span class="home-resource-type">Open parameter library · FWO {{ site.data.open_resources.fwo_grant }}</span>

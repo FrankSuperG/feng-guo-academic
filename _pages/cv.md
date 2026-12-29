@@ -104,8 +104,10 @@ Browse [papers, preprints and conference talks]({{ '/publications/' | relative_u
 
 <h2 id="open-source--community"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Open-Source &amp; Community</h2>
 
-My [open-source battery research tools]({{ '/repositories/' | relative_url }}) include [CPG-SPMT](https://github.com/FrankSuperG/CPG-SPMT), a single particle model with thermal effects, and the [Electrochemical Battery Model Atlas](https://github.com/FrankSuperG/electrochemical-battery-model-atlas), a reproducibility guide.
+[Open-source battery research tools]({{ '/repositories/' | relative_url }})
 
+- **[CPG-SPMT]({{ site.data.open_resources.cpg_spmt.github }})** implements a parameter-grouped single particle model with thermal effects. [Zenodo DOI {{ site.data.open_resources.cpg_spmt.doi }}](https://doi.org/{{ site.data.open_resources.cpg_spmt.doi }})
+- **[Electrochemical Battery Model Atlas]({{ site.data.open_resources.model_atlas.github }})** documents public battery models and how to reproduce their examples. [Zenodo DOI {{ site.data.open_resources.model_atlas.doi }}](https://doi.org/{{ site.data.open_resources.model_atlas.doi }})
 - **[E-BatP]({{ site.data.open_resources.ebatp.github }})** provides traceable electrochemical parameters and supporting cell measurements. [Zenodo DOI {{ site.data.open_resources.ebatp.doi }}](https://doi.org/{{ site.data.open_resources.ebatp.doi }})
 - **[Battery Failure Atlas]({{ site.data.open_resources.batfa.github }})** indexes BMS recordings, field diagnoses and controlled failure tests. [Zenodo DOI {{ site.data.open_resources.batfa.doi }}](https://doi.org/{{ site.data.open_resources.batfa.doi }})
 

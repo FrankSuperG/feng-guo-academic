@@ -1,4 +1,10 @@
 fwo_grant: "1252326N"
+cpg_spmt:
+  github: https://github.com/FrankSuperG/CPG-SPMT
+  doi: "10.5281/zenodo.25759231"
+model_atlas:
+  github: https://github.com/FrankSuperG/electrochemical-battery-model-atlas
+  doi: "10.5281/zenodo.22915713"
 ebatp:
   github: https://github.com/FrankSuperG/electrochemical-battery-parameters
   doi: "10.5281/zenodo.25758604"

@@ -25,13 +25,17 @@ nav_order: 4
       <ul>
         <li>Parabolic approximation for efficient SPM state-space implementation</li>
         <li>14 grouped parameters, including temperature-dependent activation-energy terms</li>
-        <li>Validated across 24 conditions: 8 temperatures and 3 drive cycles</li>
+        <li>Calibrated with BOLT on 24 conditions across 8 temperatures and 3 drive cycles</li>
       </ul>
       <div class="repo-actions">
-        <a itemprop="codeRepository" href="https://github.com/FrankSuperG/CPG-SPMT" class="repo-link" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github"></i>
+        <a itemprop="codeRepository" href="{{ site.data.open_resources.cpg_spmt.github }}" class="repo-link" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
           <span>View repository</span>
           <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://doi.org/{{ site.data.open_resources.cpg_spmt.doi }}" class="repo-link repo-link--secondary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-fingerprint" aria-hidden="true"></i>
+          <span>Zenodo DOI {{ site.data.open_resources.cpg_spmt.doi }}</span>
         </a>
         <a class="repo-link repo-link--secondary" href="{{ '/publications/' | relative_url }}#guo2026_cpc">CPG-SPMT paper</a>
       </div>
@@ -47,15 +51,21 @@ nav_order: 4
         A curated, reproducibility-focused guide to public electrochemical battery model repositories and workflows, covering DFN/P2D, SPM, SPMe, thermal coupling, and degradation models.
       </p>
       <ul>
-        <li>Indexes 19 public model repositories or workflows</li>
-        <li>Documents 16 successful reproductions with command-level evidence</li>
+        <li>Indexes 21 public battery modelling projects</li>
+        <li>Documents at least one reproduced core example for 18 projects, with commands and results</li>
         <li>Includes model pages, numerical-method notes, reproduction dashboards, and a staged reading roadmap</li>
       </ul>
-      <a href="https://github.com/FrankSuperG/electrochemical-battery-model-atlas" class="repo-link" target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-github"></i>
-        <span>View repository</span>
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-      </a>
+      <div class="repo-actions">
+        <a href="{{ site.data.open_resources.model_atlas.github }}" class="repo-link" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <span>View repository</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://doi.org/{{ site.data.open_resources.model_atlas.doi }}" class="repo-link repo-link--secondary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-fingerprint" aria-hidden="true"></i>
+          <span>Zenodo DOI {{ site.data.open_resources.model_atlas.doi }}</span>
+        </a>
+      </div>
     </div>
   </article>
 
