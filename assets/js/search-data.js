@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-repositories",
           title: "Repositories",
-          description: "Explore Feng Guo’s open battery research tools: CPG-SPMT, the Electrochemical Battery Model Atlas, E-BatP parameters and the RoboBATT robot telemetry dataset.",
+          description: "Explore Feng Guo’s open battery research tools: CPG-SPMT, the Electrochemical Battery Model Atlas, E-BatP, Battery Failure Atlas and RoboBATT.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/feng-guo-academic/repositories/";
